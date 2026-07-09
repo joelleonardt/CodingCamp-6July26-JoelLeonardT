@@ -1,0 +1,300 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Set up project structure and static HTML scaffold": [
+      {
+        "executionId": "0550b3d9-067a-496b-aa3b-2936a240b06b",
+        "chatSessionId": "sess_12682f44-a3df-49aa-bef2-ed899148a9d9",
+        "timestamp": 1783618569476
+      },
+      {
+        "executionId": "0550b3d9-067a-496b-aa3b-2936a240b06b",
+        "chatSessionId": "sess_12682f44-a3df-49aa-bef2-ed899148a9d9",
+        "timestamp": 1783618849000
+      }
+    ],
+    "2. Implement `Validator` module": [
+      {
+        "executionId": "c05d7ee3-cbf0-45ac-91c1-856556153dc9",
+        "chatSessionId": "sess_18a5167c-6d6b-48c7-8f24-200b0a36f12a",
+        "timestamp": 1783618869498
+      },
+      {
+        "executionId": "c05d7ee3-cbf0-45ac-91c1-856556153dc9",
+        "chatSessionId": "sess_18a5167c-6d6b-48c7-8f24-200b0a36f12a",
+        "timestamp": 1783619360957
+      }
+    ],
+    "2.1 Write `Validator.validate(name, amount, category)` in `js/app.js`": [
+      {
+        "executionId": "dbe6f4a2-526b-4414-a2fd-35e6b8c58cbd",
+        "chatSessionId": "sess_3fe082fc-aeee-4186-bedb-9284507ded25",
+        "timestamp": 1783619375920
+      },
+      {
+        "executionId": "dbe6f4a2-526b-4414-a2fd-35e6b8c58cbd",
+        "chatSessionId": "sess_3fe082fc-aeee-4186-bedb-9284507ded25",
+        "timestamp": 1783619501786
+      }
+    ],
+    "3. Implement `StorageService` module": [
+      {
+        "executionId": "79d002ae-8eef-47c1-bfbe-7cff9cbe4756",
+        "chatSessionId": "sess_2afe9335-1f0f-4fe4-a06d-aadd3df5fd61",
+        "timestamp": 1783619519666
+      },
+      {
+        "executionId": "79d002ae-8eef-47c1-bfbe-7cff9cbe4756",
+        "chatSessionId": "sess_2afe9335-1f0f-4fe4-a06d-aadd3df5fd61",
+        "timestamp": 1783619718069
+      }
+    ],
+    "3.1 Write `StorageService.loadTransactions()`, `saveTransactions()`, `loadSpendingLimit()`, `saveSpendingLimit()` in `js/app.js`": [
+      {
+        "executionId": "063b7d08-e492-4630-8df6-1cb21cd949ba",
+        "chatSessionId": "sess_ad19f3bc-312d-4096-91b5-f4e809bb4632",
+        "timestamp": 1783619732575
+      },
+      {
+        "executionId": "063b7d08-e492-4630-8df6-1cb21cd949ba",
+        "chatSessionId": "sess_ad19f3bc-312d-4096-91b5-f4e809bb4632",
+        "timestamp": 1783619820214
+      }
+    ],
+    "4. Implement `TransactionService` module": [
+      {
+        "executionId": "aee47a94-3bc7-492a-b409-854a487fa1e8",
+        "chatSessionId": "sess_41a86b88-6f8c-4500-9bf4-ad02e079b525",
+        "timestamp": 1783619837994
+      },
+      {
+        "executionId": "aee47a94-3bc7-492a-b409-854a487fa1e8",
+        "chatSessionId": "sess_41a86b88-6f8c-4500-9bf4-ad02e079b525",
+        "timestamp": 1783620023516
+      }
+    ],
+    "4.1 Write `TransactionService.add()` and `TransactionService.remove()` in `js/app.js`": [
+      {
+        "executionId": "aee47a94-3bc7-492a-b409-854a487fa1e8",
+        "chatSessionId": "sess_41a86b88-6f8c-4500-9bf4-ad02e079b525",
+        "timestamp": 1783620016770
+      },
+      {
+        "executionId": "540d1377-5939-40b9-bc96-f7005ec93e56",
+        "chatSessionId": "sess_e8b3e95c-1966-451f-9a3b-f7cad7f39e95",
+        "timestamp": 1783620038898
+      },
+      {
+        "executionId": "540d1377-5939-40b9-bc96-f7005ec93e56",
+        "chatSessionId": "sess_e8b3e95c-1966-451f-9a3b-f7cad7f39e95",
+        "timestamp": 1783620059748
+      }
+    ],
+    "4.2 Write `TransactionService.computeTotal()` in `js/app.js`": [
+      {
+        "executionId": "aee47a94-3bc7-492a-b409-854a487fa1e8",
+        "chatSessionId": "sess_41a86b88-6f8c-4500-9bf4-ad02e079b525",
+        "timestamp": 1783620023175
+      },
+      {
+        "executionId": "30758864-2f1d-429d-a5b9-39e16b5c106a",
+        "chatSessionId": "sess_914c3d46-412f-4ebf-abec-39700a9d25b9",
+        "timestamp": 1783620074362
+      },
+      {
+        "executionId": "30758864-2f1d-429d-a5b9-39e16b5c106a",
+        "chatSessionId": "sess_914c3d46-412f-4ebf-abec-39700a9d25b9",
+        "timestamp": 1783620093675
+      }
+    ],
+    "5. Implement `TransactionService.groupByCategory()` and `TransactionService.sort()`": [
+      {
+        "executionId": "eaf460ab-1eec-4121-84c9-47c567714308",
+        "chatSessionId": "sess_8b480804-f44e-4a2a-ac77-fe361e823d69",
+        "timestamp": 1783620109831
+      },
+      {
+        "executionId": "eaf460ab-1eec-4121-84c9-47c567714308",
+        "chatSessionId": "sess_8b480804-f44e-4a2a-ac77-fe361e823d69",
+        "timestamp": 1783620290126
+      }
+    ],
+    "5.1 Write `TransactionService.groupByCategory()` in `js/app.js`": [
+      {
+        "executionId": "3e244ec9-884d-415a-a971-312523c4b50d",
+        "chatSessionId": "sess_b18f0668-5f73-47e3-8388-1c4fb055369e",
+        "timestamp": 1783620310512
+      },
+      {
+        "executionId": "3e244ec9-884d-415a-a971-312523c4b50d",
+        "chatSessionId": "sess_b18f0668-5f73-47e3-8388-1c4fb055369e",
+        "timestamp": 1783620386736
+      }
+    ],
+    "5.4 Write `TransactionService.sort()` in `js/app.js`": [
+      {
+        "executionId": "fbf18287-d202-4a3a-99cf-538cc6e72925",
+        "chatSessionId": "sess_b244b163-e6f7-4cde-9dbf-cceeb4973bd2",
+        "timestamp": 1783620402297
+      },
+      {
+        "executionId": "fbf18287-d202-4a3a-99cf-538cc6e72925",
+        "chatSessionId": "sess_b244b163-e6f7-4cde-9dbf-cceeb4973bd2",
+        "timestamp": 1783620469155
+      }
+    ],
+    "6. Implement `TransactionService.groupByMonth()`": [
+      {
+        "executionId": "8f799826-c1d7-4823-9c4f-d1e437e05277",
+        "chatSessionId": "sess_19e3b998-16a1-404a-97c0-d83de2238ad1",
+        "timestamp": 1783620492313
+      },
+      {
+        "executionId": "8f799826-c1d7-4823-9c4f-d1e437e05277",
+        "chatSessionId": "sess_19e3b998-16a1-404a-97c0-d83de2238ad1",
+        "timestamp": 1783620654009
+      }
+    ],
+    "6.1 Write `TransactionService.groupByMonth()` in `js/app.js`": [
+      {
+        "executionId": "2d9e6691-33dc-499d-9f7d-a21a605c13a0",
+        "chatSessionId": "sess_d66d1d67-4cb1-435a-ac74-d2ac592ee028",
+        "timestamp": 1783620670130
+      },
+      {
+        "executionId": "2d9e6691-33dc-499d-9f7d-a21a605c13a0",
+        "chatSessionId": "sess_d66d1d67-4cb1-435a-ac74-d2ac592ee028",
+        "timestamp": 1783621135716
+      }
+    ],
+    "7. Checkpoint — Ensure all pure-logic tests pass": [
+      {
+        "executionId": "b0c53570-b7bb-4340-bed2-2e2def8cdb6b",
+        "chatSessionId": "sess_98949aec-901d-4d98-b73e-94d6b2abe83e",
+        "timestamp": 1783621154293
+      }
+    ],
+    "8. Implement `BalanceDisplay` module": [
+      {
+        "executionId": "b17c0c1f-696a-4ba5-8d7d-99e0ea2ef71d",
+        "chatSessionId": "sess_e3f8635f-a4f6-4df4-9086-49b9c88b6383",
+        "timestamp": 1783622356858
+      },
+      {
+        "executionId": "b17c0c1f-696a-4ba5-8d7d-99e0ea2ef71d",
+        "chatSessionId": "sess_e3f8635f-a4f6-4df4-9086-49b9c88b6383",
+        "timestamp": 1783622578771
+      }
+    ],
+    "8.1 Write `BalanceDisplay.render(total, spendingLimit)` in `js/app.js`": [
+      {
+        "executionId": "b17c0c1f-696a-4ba5-8d7d-99e0ea2ef71d",
+        "chatSessionId": "sess_e3f8635f-a4f6-4df4-9086-49b9c88b6383",
+        "timestamp": 1783622578622
+      }
+    ],
+    "10. Implement `ChartManager` module": [
+      {
+        "executionId": "4cd058e3-b946-4d1f-8683-41df6a2e85ec",
+        "chatSessionId": "sess_2ee2ac2b-9ee3-4782-acd7-fa7583538ae6",
+        "timestamp": 1783622598244
+      },
+      {
+        "executionId": "4cd058e3-b946-4d1f-8683-41df6a2e85ec",
+        "chatSessionId": "sess_2ee2ac2b-9ee3-4782-acd7-fa7583538ae6",
+        "timestamp": 1783622717746
+      }
+    ],
+    "9. Implement `TransactionListView` module": [
+      {
+        "executionId": "206d2b7a-b7ce-4ce3-b33a-6090fe37e012",
+        "chatSessionId": "sess_978c18bb-bc4b-4636-be39-e276ce8cc00c",
+        "timestamp": 1783622739574
+      },
+      {
+        "executionId": "ab576d1c-16ca-4cba-bc53-b9b95f568de1",
+        "chatSessionId": "sess_8704aebd-3525-4761-99f5-434998fba5f0",
+        "timestamp": 1783624968887
+      },
+      {
+        "executionId": "ab576d1c-16ca-4cba-bc53-b9b95f568de1",
+        "chatSessionId": "sess_8704aebd-3525-4761-99f5-434998fba5f0",
+        "timestamp": 1783625040216
+      }
+    ],
+    "11. Implement `MonthlySummaryView` module": [
+      {
+        "executionId": "e560b3ea-aeaa-49c0-8472-5cf836020d21",
+        "chatSessionId": "sess_c8203571-059e-4286-8655-e1c422d261ff",
+        "timestamp": 1783623462365
+      },
+      {
+        "executionId": "e560b3ea-aeaa-49c0-8472-5cf836020d21",
+        "chatSessionId": "sess_c8203571-059e-4286-8655-e1c422d261ff",
+        "timestamp": 1783623691422
+      }
+    ],
+    "12. Implement `App` coordinator and wire everything together": [
+      {
+        "executionId": "6afdfc00-0721-4493-b6a5-b7855a045a47",
+        "chatSessionId": "sess_6e36d0b1-8c85-426a-9e92-859c39648e14",
+        "timestamp": 1783623720569
+      },
+      {
+        "executionId": "6afdfc00-0721-4493-b6a5-b7855a045a47",
+        "chatSessionId": "sess_6e36d0b1-8c85-426a-9e92-859c39648e14",
+        "timestamp": 1783623872781
+      }
+    ],
+    "12.2 Write `App.render()` in `js/app.js`": [
+      {
+        "executionId": "a34f8cbe-feac-4efb-a60e-45aead2694be",
+        "chatSessionId": "sess_0f702819-4c0e-45e3-bd4d-94cdf315b91b",
+        "timestamp": 1783623894323
+      },
+      {
+        "executionId": "a34f8cbe-feac-4efb-a60e-45aead2694be",
+        "chatSessionId": "sess_0f702819-4c0e-45e3-bd4d-94cdf315b91b",
+        "timestamp": 1783623972386
+      }
+    ],
+    "12.3 Add `DOMContentLoaded` listener at the bottom of `js/app.js` to call `App.init()`": [
+      {
+        "executionId": "5582cac1-59ef-462c-8fb6-8bf60b3fdfac",
+        "chatSessionId": "sess_e9e48810-82ca-47b7-986c-d6230d6964e3",
+        "timestamp": 1783623991230
+      },
+      {
+        "executionId": "5582cac1-59ef-462c-8fb6-8bf60b3fdfac",
+        "chatSessionId": "sess_e9e48810-82ca-47b7-986c-d6230d6964e3",
+        "timestamp": 1783624032824
+      }
+    ],
+    "13. Apply CSS styling in `css/style.css`": [
+      {
+        "executionId": "c0e86e59-0ddf-4310-9670-0713f55731cf",
+        "chatSessionId": "sess_8ca7a8d6-c4f3-423f-9f9b-90af8dd7fb5e",
+        "timestamp": 1783624056488
+      },
+      {
+        "executionId": "c0e86e59-0ddf-4310-9670-0713f55731cf",
+        "chatSessionId": "sess_8ca7a8d6-c4f3-423f-9f9b-90af8dd7fb5e",
+        "timestamp": 1783624185231
+      }
+    ],
+    "14. Final checkpoint — Ensure all tests pass and the page renders correctly": [
+      {
+        "executionId": "2b961d70-34a7-4569-8cab-809e2917dfe9",
+        "chatSessionId": "sess_ed18fd1b-0186-4963-a9ff-9b160ce94346",
+        "timestamp": 1783624228212
+      }
+    ],
+    "9.1 Write `TransactionListView.render(transactions, onDelete)` in `js/app.js`": [
+      {
+        "executionId": "ab576d1c-16ca-4cba-bc53-b9b95f568de1",
+        "chatSessionId": "sess_8704aebd-3525-4761-99f5-434998fba5f0",
+        "timestamp": 1783625039914
+      }
+    ]
+  }
+}
